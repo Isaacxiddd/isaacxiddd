@@ -89,8 +89,8 @@ Juego interactivo que desafía la percepción humana en la era de la IA. Interfa
 ## Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=isaacxiddd&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=isaacxiddd&layout=compact&theme=tokyonight&hide_border=true" height="150" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=isaacxiddd&theme=tokyonight&show_icons=true&hide_border=true" height="150" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=isaacxiddd&theme=tokyonight&hide_border=true" height="150" />
 </p>
 
 ---
