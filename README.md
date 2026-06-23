@@ -1,7 +1,7 @@
 <h1 align="center">Hola, soy Isaac García 👋</h1>
 
 <p align="center">
-  <strong>Backend Developer & Systems Automation</strong><br/>
+  <strong>FullStack Developer & Systems Automation</strong><br/>
   Estudiante de Ingeniería en Sistemas · Argentina
 </p>
 
